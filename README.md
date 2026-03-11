@@ -2,14 +2,13 @@ Your content is already almost Markdown, but some parts (like the architecture a
 
 Here is the **clean, fully correct `README.md` in Markdown** you can paste directly into GitHub:
 
-```markdown
+
 # 🎓 ÉtudeSync
 ### Study & Collaboration Platform
 
 🎥 **Project Demo / Full Project File**  
 👉 https://drive.google.com/file/d/1vGTY23BAmhHEnPErLMPo4ospsqSfDfWN/view?usp=sharing
 
----
 
 ![HTML](https://img.shields.io/badge/Frontend-HTML-orange)
 ![CSS](https://img.shields.io/badge/Style-CSS-blue)
@@ -18,7 +17,6 @@ Here is the **clean, fully correct `README.md` in Markdown** you can paste direc
 ![MySQL](https://img.shields.io/badge/Database-MySQL-lightblue)
 ![Status](https://img.shields.io/badge/Project-Completed-success)
 
----
 
 # 📚 About the Project
 
@@ -226,6 +224,4 @@ Hyderabad, India
 
 If you like this project, consider giving it a **star ⭐ on GitHub**.
 
-```
 
----
